@@ -153,8 +153,8 @@ Ejemplo de configuración en un cliente MCP:
 }
 ```
 
-## Autor
+## Autores
 
-**Esteban Abad** · Estudiante de Ingeniería en Sistemas de Información.
-**Agustin Bonvin** · Estudiante de Ingeniería en Sistemas de Información.
-**Lorenzo Rivas Piva** · Estudiante de Ingeniería en Sistemas de Información.
+- **Esteban Abad** · Estudiante de Ingeniería en Sistemas de Información.
+- **Agustin Bonvin** · Estudiante de Ingeniería en Sistemas de Información.
+- **Lorenzo Rivas Piva** · Estudiante de Ingeniería en Sistemas de Información.
